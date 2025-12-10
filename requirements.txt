@@ -1,0 +1,15 @@
+# Stock Analysis Application - Required Python Packages
+# Install with: pip install -r requirements.txt
+
+# Required for chart generation
+matplotlib>=3.5.0
+
+# Optional - for web scraping functionality
+selenium>=4.0.0
+beautifulsoup4>=4.10.0
+
+# Note: tkinter is usually included with Python
+# If not available, install with:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Mac: Usually pre-installed
+# Windows: Usually pre-installed
